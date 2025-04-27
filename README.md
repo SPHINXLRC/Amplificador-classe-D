@@ -7,7 +7,6 @@
 
 <p align="center">
         <a href="#overview">Overview</a> •
-    <a href="#licenses">Licenses</a>
 </p>
 
 ## Overview
