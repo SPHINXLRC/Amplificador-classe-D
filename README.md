@@ -1,14 +1,27 @@
 
 
 <h1 align="center">
-        Amplificador de áudio Classe-D em ponte-H
+        Class-D Audio Amplifier with H-Bridge 
         <br>
 </h1>
 
 <p align="center">
         <a href="#overview">Overview</a> •
+        <a href="#circuit">Circuit</a>
 </p>
 
 ## Overview
-O amplificador de áudio Classe-D é um amplificador onde seu rendimento do sistema é mais elevado quando em comparação a seus equivalentes Classe-A, Classe-B e Classe-AB. Sendo que geralmente, tal rendimento permanece a cima de 90%, mantendo uma linearidade muito desejável para processamento de sinais.
+The Class-D audio amplifier is an amplifier where its system performance is elevated when compared to its counterparts such as Class-A, Class B and Class-AB. Normally, such performance remain above 90%, retaining excellent linearity, which is crucial for signal processing applications.
+
+## Circuit
+The circuit of the project is composed of 8 different parts. And they are explained as follows:
+
+# Sources
+# Triangle Wave Generator
+# Comparator
+# Dead time generator
+# Level Shifter
+# Switching / Driver 1
+# Output filter / Load
+# Switching / Driver 2
 
