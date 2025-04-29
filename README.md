@@ -16,12 +16,12 @@ The Class-D audio amplifier is an amplifier where its system performance is elev
 ## Circuit
 The circuit of the project is composed of 8 different parts. And they are explained as follows:
 
-# Sources
-# Triangle Wave Generator
-# Comparator
-# Dead time generator
-# Level Shifter
-# Switching / Driver 1
-# Output filter / Load
-# Switching / Driver 2
+### Sources
+### Triangle Wave Generator
+### Comparator
+### Dead time generator
+### Level Shifter
+### Switching / Driver 1
+### Output filter / Load
+### Switching / Driver 2
 
