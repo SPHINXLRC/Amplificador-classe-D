@@ -25,16 +25,19 @@ The circuit of the project is composed of 8 different parts. And they are explai
 <p align="center">
     <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Triangular_wave_generator.png" width="400">
 </p>
+
 ### Comparator
 <p align="center">
     <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Comparator.png" width="400">
 </p>
+
 ### Dead time generator
 
 ### Level Shifter
 <p align="center">
     <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Level_shifter.png" width="400">
 </p>
+
 ### Switching / Driver 1
 ### Output filter / Load
 ### Switching / Driver 2
