@@ -18,27 +18,26 @@ The circuit of the project is composed of 8 different parts. And they are explai
 
 ### Sources
 <p align="center">
-    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Sources.png" width="400">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Sources.png" width="400">
 </p>
 
 ### Triangle Wave Generator
 <p align="center">
-    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Triangular_wave_generator.png" width="400">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Triangular_wave_generator.png" width="400">
 </p>
 
 ### Comparator
 <p align="center">
-    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Comparator.png" width="400">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Comparator.png" width="400">
 </p>
 
 ### Dead time generator
 
 ### Level Shifter
 <p align="center">
-    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Level_shifter.png" width="400">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Level_shifter.png" width="400">
 </p>
 
 ### Switching / Driver 1
 ### Output filter / Load
 ### Switching / Driver 2
-
