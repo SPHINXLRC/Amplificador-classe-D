@@ -39,5 +39,13 @@ The circuit of the project is composed of 8 different parts. And they are explai
 </p>
 
 ### Switching / Driver 1
+<p align="center">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Gate_driver.png" width="400">
+</p>
+
 ### Output filter / Load
+
 ### Switching / Driver 2
+<p align="center">
+    <img src="https://github.com/SPHINXLRC/Amplificador-classe-D/blob/main/Docs/Pictures/Gate_driver.png" width="400">
+</p>
